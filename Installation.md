@@ -1,0 +1,1 @@
+Install the plugin like any WordPress plugin :) See [Managing Plugins](http://codex.wordpress.org/Managing_Plugins#Automatic_Plugin_Installation).
