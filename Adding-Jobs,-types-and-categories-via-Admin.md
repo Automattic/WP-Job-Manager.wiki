@@ -18,3 +18,8 @@ Next, look at the _job listing data_ panel below. This is where you enter job an
 Finally, in the sidebar you will see two taxonomies; job categories and job types. Select 1 job type, and as many categories as you wish. This works the same as with posts.
 
 When you are done, hit _publish_ to make the Job Listing live. When published, the job listing's expiry date will be set based on the __Listing duration__ option in settings.
+
+## Adding/editing Job types and categories
+From the admin menu you will also see links to __Job Categories__ and __Job Types__. These two sections let you add, edit and delete terms. 
+
+These sections work in exactly the same way as Post categories so see [Posts Categories Screen](http://codex.wordpress.org/Posts_Categories_Screen) for reference.
