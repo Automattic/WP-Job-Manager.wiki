@@ -22,6 +22,30 @@ Show 12 of the most recent jobs without filters and pagination.
 [jobs per_page="12" show_filters="false"]
 ```
 
+## `[job]`
+
+Outputs a single job by ID. You can find the id by viewing the list of jobs in admin.
+
+Example:
+
+```php
+[job id="10"]
+```
+
+## `[job_summary]`
+
+Outputs a single job's summary by ID. You can find the id by viewing the list of jobs in admin.
+
+Example:
+
+```php
+[job_summary id="10"]
+```
+
+Example output:
+
+![A job summary](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.28.44.png)
+
 ## `[submit_job_form]`
 
 This shortcode outputs the submit job form. There are no other arguments needed. See [Job Submission Form](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Submission-Form).
@@ -41,31 +65,3 @@ Usage:
 ```php
 [job_dashboard]
 ```
-
-## `[job]`
-
-Outputs a single job by ID. You can find the id by viewing the list of jobs in admin.
-
-Example:
-
-```php
-[job id="10"]
-```
-
-Example output:
-
-![A job](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.25.49.png)
-
-## `[job_summary]`
-
-Outputs a single job's summary by ID. You can find the id by viewing the list of jobs in admin.
-
-Example:
-
-```php
-[job_summary id="10"]
-```
-
-Example output:
-
-![A job summary](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.28.44.png)
