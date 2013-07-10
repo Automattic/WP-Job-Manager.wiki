@@ -3,3 +3,4 @@ __Usage__
 * [Administrating submitted jobs](https://github.com/mikejolley/WP-Job-Manager/wiki/Administrating-submitted-jobs)
 * [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/Settings)
 * [Shortcode Reference](https://github.com/mikejolley/WP-Job-Manager/wiki/Shortcode-Reference)
+* [Job Submission Form](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Submission-Form/)
