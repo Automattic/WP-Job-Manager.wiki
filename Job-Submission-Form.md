@@ -9,10 +9,10 @@ The first field in the job form shows the "Your account" row. This field's displ
 
 ![Your account](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.41.34.png)
 
-1/ If the user is logged in this shows the currently logged in user.
-2/ If the user is logged out, accounts are not mandatory, and "Allow account creation" is disabled this shows a sign in link.
-3/ If the user is logged out, accounts __are__ mandatory, and "Allow account creation" is disabled the form is disabled.
-4/ If the user is logged out, accounts __are__ mandatory, and "Allow account creation" is __enabled__ an email field is shown to allow signup.
+1. If the user is logged in this shows the currently logged in user.
+2. If the user is logged out, accounts are not mandatory, and "Allow account creation" is disabled this shows a sign in link.
+3. If the user is logged out, accounts __are__ mandatory, and "Allow account creation" is disabled the form is disabled.
+4. If the user is logged out, accounts __are__ mandatory, and "Allow account creation" is __enabled__ an email field is shown to allow signup.
 
 ### Job Fields
 The top-most part of the form shows the Job Fields - this includes:
