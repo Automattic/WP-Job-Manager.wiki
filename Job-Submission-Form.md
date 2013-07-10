@@ -4,7 +4,7 @@ The __Job submission form__ is shortcode powered and must be added to a WordPres
 [submit_job_form]
 ```
 
-## Form fields
+## Step 1 - Job and Company Detail Fields
 The first field in the job form shows the "Your account" row. This field's display varies depending on your settings.
 
 ![Your account](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.41.34.png)
@@ -40,3 +40,9 @@ Beneath the Job fields there is a section for company information. These include
 
 ### Pre-filled fields
 Fields will be pre-filled where appropriate if the user is logged in and has submitted a job in the past.
+
+## Step 2 - Preview
+The preview page shows the job details which have been submitted in the style of a single job listing. The user may click "Edit" to change the details of their listing, or "Submit" to submit their listing for viewing or approval (depending on your settings).
+
+## Step 3 - Confirmation
+A short message stating the status of their newly created listing.
