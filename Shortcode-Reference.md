@@ -1,5 +1,7 @@
 WP Job Manager adds several shortcodes which you can use to display jobs and forms. These are listed below.
 
+__An important note for all shortcodes:__ Ensure they are not wrapped with any tags when adding them to your posts/pages. To check this, view the page content in 'html' mode and remove any formatting surrounding the shortcodes. This will prevent styling issues.
+
 ## `[jobs]`
 
 This shortcode shows the __job archive__ which is a list of the jobs on your site.
@@ -22,17 +24,28 @@ Show 12 of the most recent jobs without filters and pagination.
 
 ## `[submit_job_form]`
 
+This shortcode outputs the submit job form. There are no other arguments needed. See [Job Submission Form](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Submission-Form).
+
+Usage:
+
+```php
+[submit_job_form]
+```
+
 ## `[job_dashboard]`
+
+This shortcode outputs the job dashboard used by logged in users. There are no other arguments needed. See [Job Dashboard](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Dashboard).
+
+Usage:
+
+```php
+[job_dashboard]
+```
 
 ## `[job]`
 
+Outputs a single job by ID.
+
 ## `[job_summary]`
 
-
-
-* [jobs] - Show the job archive
-* [submit_job_form] - Frontend submission form
-* [job_dashboard] - Output the job dashboard for logged in users
-* [job] - Output a single job by ID
-* [job_summary] - Output a job summary by ID
-
+Outputs a single job's summary by ID.
