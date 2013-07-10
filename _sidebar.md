@@ -1,1 +1,1 @@
-Adding-Jobs,-types-and-categories-via-Admin
+[Adding Jobs via Admin](https://github.com/mikejolley/WP-Job-Manager/wiki/Adding-Jobs,-types-and-categories-via-Admin)
