@@ -44,8 +44,28 @@ Usage:
 
 ## `[job]`
 
-Outputs a single job by ID.
+Outputs a single job by ID. You can find the id by viewing the list of jobs in admin.
+
+Example:
+
+```php
+[job id="10"]
+```
+
+Example output:
+
+![A job](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.25.49.png)
 
 ## `[job_summary]`
 
-Outputs a single job's summary by ID.
+Outputs a single job's summary by ID. You can find the id by viewing the list of jobs in admin.
+
+Example:
+
+```php
+[job_summary id="10"]
+```
+
+Example output:
+
+![A job summary](http://mikejolley.com/wp-content/uploads/2013/07/Screen-Shot-2013-07-10-at-20.28.44.png)
