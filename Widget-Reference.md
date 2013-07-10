@@ -1,0 +1,1 @@
+WP Job Manager includes a recent Jobs Widget.
