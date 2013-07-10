@@ -16,17 +16,21 @@ This shortcode takes the following arguments:
 
 ### Examples
 
-Show 12 of the most recent jobs without filters and pagination.
+Show 12 of the most recent jobs without filters and pagination:
 
 ```php
 [jobs per_page="12" show_filters="false"]
 ```
 
+Show 20 jobs at a time, ordered by title, with categories disabled:
+
+```php
+[jobs per_page="20" orderby="title" show_categories=false]
+```
+
 ## `[job]`
 
-Outputs a single job by ID. You can find the id by viewing the list of jobs in admin.
-
-Example:
+Outputs a single job by ID. You can find the id by viewing the list of jobs in admin. Example:
 
 ```php
 [job id="10"]
@@ -34,9 +38,7 @@ Example:
 
 ## `[job_summary]`
 
-Outputs a single job's summary by ID. You can find the id by viewing the list of jobs in admin.
-
-Example:
+Outputs a single job's summary by ID. You can find the id by viewing the list of jobs in admin. Example:
 
 ```php
 [job_summary id="10"]
@@ -48,9 +50,7 @@ Example output:
 
 ## `[submit_job_form]`
 
-This shortcode outputs the submit job form. There are no other arguments needed. See [Job Submission Form](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Submission-Form).
-
-Usage:
+This shortcode outputs the submit job form. There are no other arguments needed. See [Job Submission Form](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Submission-Form). Usage:
 
 ```php
 [submit_job_form]
@@ -58,9 +58,7 @@ Usage:
 
 ## `[job_dashboard]`
 
-This shortcode outputs the job dashboard used by logged in users. There are no other arguments needed. See [Job Dashboard](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Dashboard).
-
-Usage:
+This shortcode outputs the job dashboard used by logged in users. There are no other arguments needed. See [Job Dashboard](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Dashboard). Usage:
 
 ```php
 [job_dashboard]
