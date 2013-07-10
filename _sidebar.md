@@ -6,6 +6,11 @@ __Usage__
 * [Shortcode Reference](https://github.com/mikejolley/WP-Job-Manager/wiki/Shortcode-Reference)
 * [Job Submission Form](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Submission-Form/)
 * [Job Dashboard](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-dashboard/)
+* [Single Job Listings](https://github.com/mikejolley/WP-Job-Manager/wiki/Single-Job-Listings)
 
 __Advanced__
 * [Template Overrides](https://github.com/mikejolley/WP-Job-Manager/wiki/Template-Overrides/)
+* [Template Tags](https://github.com/mikejolley/WP-Job-Manager/wiki/Template-Tags/)
+
+__Plugins__
+* [Simple Paid Listings](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-Paid-Listings/)
