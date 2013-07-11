@@ -13,6 +13,7 @@ This shortcode takes the following arguments:
 * `order` - Defaults to 'desc'. Can be set to 'asc' or 'desc' to choose the sorting direction.
 * `show_filters` - Defaults to true. Shows filters above the job list letting the user narrow the list by keyword, location, and job type. Once a filter is chosen, active filters are listed above the jobs, as is an 'RSS' link for the current search.
 * `show_categories` - Defaults to true when categories are enabled. If enabled, the filters will also show a dropdown letting the user choose a job category to filter by.
+* `categories` - Comma separate slugs to limit the jobs to certain categories. This option overrides 'show_categories' if both are set.
 
 ### Examples
 
