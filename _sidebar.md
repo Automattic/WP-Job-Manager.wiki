@@ -1,4 +1,5 @@
 __Usage__
+* [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/Installation)
 * [Adding Jobs via Admin](https://github.com/mikejolley/WP-Job-Manager/wiki/Adding-Jobs-via-Admin)
 * [Administrating submitted jobs](https://github.com/mikejolley/WP-Job-Manager/wiki/Administrating-submitted-jobs)
 * [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/Settings)
