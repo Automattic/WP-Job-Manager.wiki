@@ -8,7 +8,7 @@ To install this plugin, please refer to the guide here: [http://codex.wordpress.
 
 ## Setup
 
-After installation head over to _Job Listings > Settings_ to configure the plugin.
+After installation, head over to _Job Listings > Settings_ to configure the plugin.
 
 * __Job Listings > Enable Tag Archives__ - Enabling tag archives will make job tags (inside jobs and tag clouds) link through to an archive of all jobs with said tag. Please note, tag archives will look like your post archives unless you create a special template to handle the display of job listings called taxonomy-job_listing_tag.php inside your theme. Creating this template is beyond the scope of this plugin and support.
 * __Job Submission > Maximum Job Tags__ - Entering a number here will limit the amount of jobs a user can define when submitting a job.
