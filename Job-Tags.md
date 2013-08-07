@@ -33,12 +33,12 @@ This can be disabled by adding 'show_tags=false' to the shortcode. e.g.
 
 ## The Tag Cloud Shortcode
 
-This plugin adds a `[job_tagcloud]` shortcode which will show job tags in a shortcode. This shortcode accepts all arguments supported by [the wp_tag_cloud() function](http://codex.wordpress.org/Function_Reference/wp_tag_cloud).
+This plugin adds a `[job_tag_cloud]` shortcode which will show job tags in a shortcode. This shortcode accepts all arguments supported by [the wp_tag_cloud() function](http://codex.wordpress.org/Function_Reference/wp_tag_cloud).
 
 Tags will only be linked if the 'Enable Tag Archives' option is enabled in the settings.
 __Example_: Show 10 tags ordered by count:
 
-```[job_tagcloud orderby="count" number="10"]```
+```[job_tag_cloud orderby="count" number="10"]```
 
 ===-
 
