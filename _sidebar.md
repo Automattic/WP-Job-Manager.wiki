@@ -15,3 +15,4 @@ __Advanced__
 
 __Plugins__
 * [Simple Paid Listings](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-Paid-Listings/)
+* [Job Tags](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Tags/)
