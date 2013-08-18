@@ -10,7 +10,9 @@ To install this plugin, please refer to the guide here: [http://codex.wordpress.
 
 To get this plugin working, *first create a page* and call it something along the lines of "My Alerts". Inside the page content add the shortcode:
 
-```[job_alerts]```
+```
+[job_alerts]
+```
 
 This will house the page where users setup and manage their alerts after becoming users of your site.
 
