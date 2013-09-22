@@ -17,3 +17,4 @@ __Addons__
 * [[Simple Paid Listings]]
 * [[Job Tags]]
 * [[Job Alerts]]
+* [[WooCommerce Paid Listings]]
