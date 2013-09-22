@@ -2,13 +2,13 @@
 <tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_info.png" /></th>
 <td style="vertical-align:middle;">
-<strong>WooCommerce Paid Listings</strong> is a plugin for WP Job Manager which lets you purchase job packages (as products) which are then used to post job listings.
+<strong>WooCommerce Paid Listings</strong> is a plugin for <strong>WP Job Manager 1.2+</strong> which lets you purchase job packages (as products) which are then used to post job listings.
 </td>
 </tr>
 <tr>
-<th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_docs.png" /></th>
+<th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_download.png" /></th>
 <td style="vertical-align:middle;">
-<strong>Documentation</strong>: Documentation can be found on this Wiki - see the links on the right.
+<strong>Download/Purchase</strong>: Documentation can be found on this Wiki - see the links on the right.
 </td>
 </tr>
 </table>
@@ -34,7 +34,7 @@ After installation the first thing you'll need to do is setup some products in W
 1. Create a new product
 2. Select the 'job package' product type
 3. Enter price etc as usual. Job Package products can be free or paid - your choice!
-4. Job Package specific options are as follows:
+4. Job Package specific options are as follows:</br>![Product options](http://mikejolley.com/wp-content/uploads/2013/09/Screen-Shot-2013-09-22-at-12.37.28.png)
  - Job listing limit - How many job listings this package lets you create once purchased
  - Job listing duration - How long job listings last (in days) before expiring when using this package
  - Feature job listings? - Whether or not job listings should be featured when using this package
@@ -76,10 +76,14 @@ Users can view their purchased/active job packs on their 'My Account' page. It w
 
 ## Advanced: Overriding Templates
 
+The following template files are included with this plugin:
 
+Template File Name | Purpose
+--- | ---
+my-packages.php | A tabular list of packages a user has bought - shown on the 'my account' page
+package-selection.php | A list of radio buttons to select a package
 
-
-
+To override these templates, copy them to `yourtheme/job_manager_wc_paid_listings/`
 
 ## Support Policy
 
