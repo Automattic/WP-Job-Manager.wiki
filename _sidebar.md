@@ -1,5 +1,5 @@
 __Usage__
-* [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/Installation)
+* [[Installation]]
 * [Adding Jobs via Admin](https://github.com/mikejolley/WP-Job-Manager/wiki/Adding-Jobs-via-Admin)
 * [Administrating submitted jobs](https://github.com/mikejolley/WP-Job-Manager/wiki/Administrating-submitted-jobs)
 * [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/Settings)
@@ -13,7 +13,7 @@ __Advanced__
 * [Template Overrides](https://github.com/mikejolley/WP-Job-Manager/wiki/Template-Overrides/)
 * [Template Tags](https://github.com/mikejolley/WP-Job-Manager/wiki/Template-Tags/)
 
-__Plugins__
+__Addons__
 * [Simple Paid Listings](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-Paid-Listings/)
 * [Job Tags](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Tags/)
 * [Job Alerts](https://github.com/mikejolley/WP-Job-Manager/wiki/Job-Alerts/)
