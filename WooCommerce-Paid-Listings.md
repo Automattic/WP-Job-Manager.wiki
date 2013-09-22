@@ -8,7 +8,7 @@
 <tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_download.png" /></th>
 <td style="vertical-align:middle;">
-<strong>Download/Purchase</strong>: Documentation can be found on this Wiki - see the links on the right.
+<a href="http://gum.co/woocommerce-paid-listings"><strong>Download/Purchase</strong> for $39.</a>
 </td>
 </tr>
 </table>
