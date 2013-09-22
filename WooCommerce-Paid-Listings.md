@@ -2,7 +2,7 @@
 <tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_info.png" /></th>
 <td style="vertical-align:middle;">
-<strong>WooCommerce Paid Listings</strong> is a plugin for <strong>WP Job Manager 1.2+</strong> which lets you purchase job packages (as products) which are then used to post job listings.
+<strong>WooCommerce Paid Listings</strong> is a plugin for <strong>WP Job Manager 1.2+</strong> which lets you purchase job packages (as products) which are then used to post job listings. <a href="http://mikejolley.com/projects/wp-job-manager/add-ons/woocommerce-paid-listings/">Read more here.</a>
 </td>
 </tr>
 <tr>
