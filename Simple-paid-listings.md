@@ -5,11 +5,11 @@ Using this plugin you can charge a single fee in order to list a job on your sit
 ## Table of Contents  
 - [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#installation)  
 - [Setup](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#setup)  
- - [Stripe Checkout](#stripe-checkout)  
- - [PayPal Standard](#paypal-standard)  
-- [Job Submission Flow](#job-submission-flow)  
-- [Security/HTTPS](#securityhttps)  
-- [Support Policy](#support-policy)  
+ - [Stripe Checkout](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#stripe-checkout)  
+ - [PayPal Standard](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#paypal-standard)  
+- [Job Submission Flow](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#job-submission-flow)  
+- [Security/HTTPS](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#securityhttps)  
+- [Support Policy](https://github.com/mikejolley/WP-Job-Manager/wiki/Simple-paid-listings#support-policy)  
 
 ## Installation
 
