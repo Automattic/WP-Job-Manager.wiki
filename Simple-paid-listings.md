@@ -2,6 +2,15 @@ _Simple Paid Listings is a paid plugin for WP Job Manager found here: [http://mi
 
 Using this plugin you can charge a single fee in order to list a job on your site using either Stripe or PayPal to collect the funds.
 
+## Table of Contents  
+- [Installation](#installation)  
+- [Setup](#setup)  
+ - [Stripe Checkout](#stripe-checkout)  
+ - [PayPal Standard](#paypal-standard)  
+- [Job Submission Flow](#job-submission-flow)  
+- [Security/HTTPS](#securityhttps)  
+- [Support Policy](#support-policy)  
+
 ## Installation
 
 To install this plugin, please refer to the guide here: [http://codex.wordpress.org/Managing_Plugins#Manual_Plugin_Installation](http://codex.wordpress.org/Managing_Plugins#Manual_Plugin_Installation)
