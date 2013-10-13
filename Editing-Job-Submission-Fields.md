@@ -9,7 +9,7 @@ add_filter( 'submit_job_form_fields', 'custom_submit_job_form_fields' );
 function custom_submit_job_form_fields( $fields ) {
  
 	// Here we target one of the job fields (job_title) and change it's label
-	$fields = ['job']['job_title']['label'] = "Custom Label";
+	$fields['job']['job_title']['label'] = "Custom Label";
 	
 	// And return the modified fields
 	return $fields;
