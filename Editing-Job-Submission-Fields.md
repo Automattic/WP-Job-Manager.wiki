@@ -1,6 +1,7 @@
 Editing job submission fields is possible via the `submit_job_form_fields` filter. Adding some code to your theme **functions.php** will allow you to edit various fields, or add new ones. See the below example which demonstrates how to change a field's label:
 
-`// Add your own function to filter the fields
+```
+// Add your own function to filter the fields
 add_filter( 'submit_job_form_fields', 'custom_submit_job_form_fields' );
  
 // This is your function which takes the fields, modifies them, and returns them
@@ -12,6 +13,7 @@ function custom_submit_job_form_fields( $fields ) {
 	
 	// And return the modified fields
 	return $fields;
-}`
+}
+```
 
 via https://gist.github.com/mikejolley/6960758
