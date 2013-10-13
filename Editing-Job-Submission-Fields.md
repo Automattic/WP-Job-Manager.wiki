@@ -17,3 +17,5 @@ function custom_submit_job_form_fields( $fields ) {
 ```
 
 via https://gist.github.com/mikejolley/6960758
+
+View the full list of core fields here: https://github.com/mikejolley/WP-Job-Manager/blob/v1.2.0/includes/forms/class-wp-job-manager-form-submit-job.php#L101
