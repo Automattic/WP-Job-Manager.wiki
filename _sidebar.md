@@ -12,6 +12,7 @@ __Usage__
 __Advanced__
 * [[Template Overrides]]
 * [[Template Tags]]
+* [[Editing-Job-Submission-Fields]]
 
 __Addons__
 * [[Simple Paid Listings]]
