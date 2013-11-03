@@ -1,4 +1,4 @@
-_Application Deadline is a paid plugin for WP Job Manager found here: [http://mikejolley.com/projects/wp-job-manager/add-ons/job-alerts/](http://mikejolley.com/projects/wp-job-manager/add-ons/application-deadline/)_
+_Application Deadline is a paid plugin for WP Job Manager found here: [http://mikejolley.com/projects/wp-job-manager/add-ons/application-deadline/](http://mikejolley.com/projects/wp-job-manager/add-ons/application-deadline/)_
 
 With this plugin, job listers can set a closing date via a new field on the job submission form. Once this date passes, the job listing is automatically ended (if enabled in the settings).
 
