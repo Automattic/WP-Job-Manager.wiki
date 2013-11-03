@@ -19,3 +19,4 @@ __Addons__
 * [[Job Tags]]
 * [[Job Alerts]]
 * [[WooCommerce Paid Listings]]
+* [[Application Deadline]]
