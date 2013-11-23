@@ -29,11 +29,13 @@ Fields in admin are of similar structure and can be edited using the 'job_manage
 
 Open up your theme functions.php field and create a function to append a new field to the jobs section. First hook it in:
 
-`add_filter( 'submit_job_form_fields', 'frontend_add_salary_field' );`
+```
+add_filter( 'submit_job_form_fields', 'frontend_add_salary_field' );
+```
 
 Then write the function:
 
-`
+```
 function frontend_add_salary_field( $fields ) {
     $fields['job']['job_salary'] = array(
         'label'       => __( 'Salary', 'job_manager' ),
@@ -44,7 +46,7 @@ function frontend_add_salary_field( $fields ) {
     );
     return $fields;
 }
-`
+```
 
 This adds a required salary field at the bottom of the jobs form.
 
@@ -52,11 +54,13 @@ This adds a required salary field at the bottom of the jobs form.
 
 Again in theme functions, hook it in:
 
-`add_filter( 'job_manager_job_listing_data_fields', 'admin_add_salary_field' );`
+```
+add_filter( 'job_manager_job_listing_data_fields', 'admin_add_salary_field' );
+```
 
 Then write your function:
 
-`
+```
 function admin_add_salary_field( $fields ) {
     $fields['_job_salary'] = array(
         'label'       => __( 'Salary', 'job_manager' ),
@@ -66,7 +70,7 @@ function admin_add_salary_field( $fields ) {
     );
     return $fields;
 }
-`
+```
 
 Note, the field name is prepended with a '_'. This is because Job Manager makes your new fields hidden meta by prepending theme. This is normal.
 
