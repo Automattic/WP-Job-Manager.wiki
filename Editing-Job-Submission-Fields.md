@@ -50,7 +50,23 @@ function frontend_add_salary_field( $fields ) {
 
 This adds a required salary field at the bottom of the jobs form.
 
-### 2. Add the field to admin
+### 2. Make the field save
+
+You'll need one more function hooked into to save the new field's data:
+
+```
+add_action( 'job_manager_update_job_data', 'frontend_add_salary_field_save' );
+```
+
+The function will update the post meta:
+
+```
+function frontend_add_salary_field_save( $job_id, $values ) {
+    update_post_meta( $job_id, '_job_salary', $values['job']['job_salary'] );
+}
+```
+
+### 3. Add the field to admin
 
 Again in theme functions, hook it in:
 
