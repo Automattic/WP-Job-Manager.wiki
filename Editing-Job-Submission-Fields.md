@@ -55,7 +55,7 @@ This adds a required salary field at the bottom of the jobs form.
 You'll need one more function hooked into to save the new field's data:
 
 ```
-add_action( 'job_manager_update_job_data', 'frontend_add_salary_field_save' );
+add_action( 'job_manager_update_job_data', 'frontend_add_salary_field_save', 10, 2 );
 ```
 
 The function will update the post meta:
