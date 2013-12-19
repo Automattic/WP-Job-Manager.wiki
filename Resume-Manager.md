@@ -17,6 +17,8 @@
 - [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#installation)  
 - [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#settings)
 - [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#shortcodes)
+- [The resume submission process](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#the-resume-submission-process)
+- [Administrating and creating resumes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#administrating-and-creating-resumes)
 - [Advanced: Overriding Templates](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#advanced-overriding-templates)
 - [Advanced: Template tags](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#advanced-template-tags)
 - [Advanced: Editing resume submission fields](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#advanced-editing-resume-submission-fields)
@@ -73,6 +75,22 @@ This shortcode is used to **output resumes** to a page. It works similarly to th
 ```
 [resumes categories="cat-1,cat-2" per_page="20"]
 ```
+
+## The resume submission process
+On the frontend resumes can be created **by logged in users** using the resume submission form shortcode (see [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#shortcodes)).
+
+Upon visiting the form, **step 1** lets the user input resume details including:
+
+1. Their name and contact details
+2. Their content/summary for the resume
+3. A category and some skills (enabled via settings)
+4. Their websites - users can add as many as they want
+5. Education and experience - again, users can add as many of these items as they want.
+
+**Step 2** is a preview where they can see how the resume will look. From then they can click back to edit the resume further, or click submit to go to **step 3** where a confirmation is displayed.
+
+## Administrating and creating resumes
+Resumes can be approved, edited, viewed or submitted manually from the **Resumes** top level menu item in WordPress admin. This functionality works a lot like posts and job listings.
 
 ## Advanced: Overriding Templates
 
