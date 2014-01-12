@@ -20,3 +20,4 @@ __Addons__
 * [[Job Alerts]]
 * [[WooCommerce Paid Listings]]
 * [[Application Deadline]]
+* [[Resume Manager]]
