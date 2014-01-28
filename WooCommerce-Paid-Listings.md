@@ -83,7 +83,7 @@ Template File Name | Purpose
 my-packages.php | A tabular list of packages a user has bought - shown on the 'my account' page
 package-selection.php | A list of radio buttons to select a package
 
-To override these templates, copy them to `yourtheme/job_manager_wc_paid_listings/`
+To override these templates, copy them to `yourtheme/wc-paid-listings/`
 
 ## Support Policy
 
