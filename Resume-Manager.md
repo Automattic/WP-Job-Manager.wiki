@@ -110,7 +110,7 @@ resume-filters.php | This contains filters for the `[resume]` shortcode, such as
 resume-submit.php | This is the form used in the resume submission process.
 resume-submitted.php | After a resume is submitted, this message is output.
 
-To override these templates, copy them to `yourtheme/resume-manager/`
+To override these templates, copy them to `yourtheme/resume_manager/`
 
 ## Advanced: Template tags
 Throughout the template files, various tags are used to output resume data. These are really mainly just wrappers for [get_post_meta](http://codex.wordpress.org/Function_Reference/get_post_meta) but some handle formatting too. The tags include:
