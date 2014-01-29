@@ -8,7 +8,7 @@
 <tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_download.png" /></th>
 <td style="vertical-align:middle;">
-<a href="https://gumroad.com/l/wp-job-manager-resumes"><strong>Purchase & Download</strong>.</a>
+<a href="https://gumroad.com/l/wp-job-manager-resumes"><strong>Download/Purchase for $39.</strong>.</a>
 </td>
 </tr>
 </table>
