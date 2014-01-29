@@ -5,12 +5,12 @@
 <strong>Resume Manager</strong> is a paid plugin for <strong>WP Job Manager 1.6+</strong> which lets you have a resume submission form and resume listings. <a href="http://mikejolley.com/projects/wp-job-manager/add-ons/resume-manager/">Read more here.</a>
 </td>
 </tr>
-<!--<tr>
+<tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_download.png" /></th>
 <td style="vertical-align:middle;">
-<a href="http://gum.co/resume-manager"><strong>Purchase & Download</strong>.</a>
+<a href="https://gumroad.com/l/wp-job-manager-resumes"><strong>Purchase & Download</strong>.</a>
 </td>
-</tr>-->
+</tr>
 </table>
 
 ## Table of Contents  
