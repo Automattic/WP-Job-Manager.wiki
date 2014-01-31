@@ -17,7 +17,14 @@
 
 To install this plugin, please refer to the guide here: [http://codex.wordpress.org/Managing_Plugins#Manual_Plugin_Installation](http://codex.wordpress.org/Managing_Plugins#Manual_Plugin_Installation)
 
+## How Indeed Jobs work
+
+This plugin lets you backfill your job board with results from Indeed dynamically. If a user searches and no results are found in your database for example, you can set this plugin to pull in X results from Indeed's API and display them instead.
+
+Any jobs shown will link right through to Indeed where the user can read more details about a position. 
+
 ## Settings
+
 The settings are found in `Job Manager > Settings > Indeed Integration`. The following settings are available:
 
 - **Publisher ID** - To show search results from Indeed you will need a publisher account. Obtain this here: [https://ads.indeed.com/jobroll/signup](https://ads.indeed.com/jobroll/signup)
@@ -25,6 +32,7 @@ The settings are found in `Job Manager > Settings > Indeed Integration`. The fol
 - **Attribution** - Indeed require attribution when including their listings. Enable this to automatically display the attribution image.
 
 ### The default query settings
+When a variable isn't set, for example prior to entering a keyword, these settings control what results are shown.
 
 - **Default query** - Enter terms to search for by default. By default terms are ANDed. For example, `web designer` would query web design jobs by default.
 - **Default location** - Enter a location to search for by default.
@@ -32,16 +40,26 @@ The settings are found in `Job Manager > Settings > Indeed Integration`. The fol
 - **Default country** - Choose a default country to show jobs from. See [https://ads.indeed.com/jobroll/xmlfeed](https://ads.indeed.com/jobroll/xmlfeed) for the full list of supported country codes.
 
 ### Backfill settings
+This settings control when Indeed jobs get shown and where.
 
 - **Backfilling (no results)** - If there are no jobs found, backfill with X jobs from Indeed instead. Leave blank or set to 0 to disable.
 - **Backfill before jobs** - Show a maximum of X jobs from Indeed above your job listings. Leave blank or set to 0 to disable.
 - **Backfill after jobs** - Show a maximum of X jobs from Indeed after the last page of your job listings. Leave blank or set to 0 to disable.
 - **Backfill per page** - For each page of jobs loaded, show a maximum of X jobs from Indeed. Leave blank or set to 0 to disable.
 
-
-
+Once configured, Indeed jobs will be listed where appropriate.
 
 ## Shortcodes
+
+The Indeed plugin comes with one shortcode: `[indeed_jobs]`. This lets you list purely jobs from Indeed based on a search you configure. It supports the following arguments:
+
+- `limit` - Defaults to 10 results
+- `sort` - Controls the d default sort order (can be set to relevance or date). Defaults to `date`.
+- `q` - Controls the default search query. Defaults to what you use in the settings.
+- `l` - Controls the default location you search for. Defaults to what you use in the settings.
+- `jt` - Controls the job type you are searching for, e.g. fulltime. Defaults to what you use in the settings.
+- `start` - Offset (defaults to 0).
+- `radius - Radius (defaults to 25) from your search location.
 
 ## Support Policy
 
