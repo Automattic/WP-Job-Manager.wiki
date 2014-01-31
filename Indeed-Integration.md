@@ -20,10 +20,26 @@ To install this plugin, please refer to the guide here: [http://codex.wordpress.
 ## Settings
 The settings are found in `Job Manager > Settings > Indeed Integration`. The following settings are available:
 
-- **Publisher ID** -
-- **Site type** - 
-- **Default query** -
-- 
+- **Publisher ID** - To show search results from Indeed you will need a publisher account. Obtain this here: [https://ads.indeed.com/jobroll/signup](https://ads.indeed.com/jobroll/signup)
+- **Site type** - Choose where results should come from. Indeed supports Job boards and Employer websites (or both).
+- **Attribution** - Indeed require attribution when including their listings. Enable this to automatically display the attribution image.
+
+### The default query settings
+
+- **Default query** - Enter terms to search for by default. By default terms are ANDed. For example, `web designer` would query web design jobs by default.
+- **Default location** - Enter a location to search for by default.
+- **Default job type** - Choose which type of job to query by default.
+- **Default country** - Choose a default country to show jobs from. See [https://ads.indeed.com/jobroll/xmlfeed](https://ads.indeed.com/jobroll/xmlfeed) for the full list of supported country codes.
+
+### Backfill settings
+
+- **Backfilling (no results)** - If there are no jobs found, backfill with X jobs from Indeed instead. Leave blank or set to 0 to disable.
+- **Backfill before jobs** - Show a maximum of X jobs from Indeed above your job listings. Leave blank or set to 0 to disable.
+- **Backfill after jobs** - Show a maximum of X jobs from Indeed after the last page of your job listings. Leave blank or set to 0 to disable.
+- **Backfill per page** - For each page of jobs loaded, show a maximum of X jobs from Indeed. Leave blank or set to 0 to disable.
+
+
+
 
 ## Shortcodes
 
