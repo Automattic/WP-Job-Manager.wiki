@@ -59,7 +59,7 @@ The Indeed plugin comes with one shortcode: `[indeed_jobs]`. This lets you list 
 - `l` - Controls the default location you search for. Defaults to what you use in the settings.
 - `jt` - Controls the job type you are searching for, e.g. fulltime. Defaults to what you use in the settings.
 - `start` - Offset (defaults to 0).
-- `radius - Radius (defaults to 25) from your search location.
+- `radius` - Radius (defaults to 25) from your search location.
 
 ## Support Policy
 
