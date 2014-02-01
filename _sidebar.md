@@ -21,3 +21,4 @@ __Addons__
 * [[WooCommerce Paid Listings]]
 * [[Application Deadline]]
 * [[Resume Manager]]
+* [[Indeed Integration]]
