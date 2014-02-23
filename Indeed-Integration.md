@@ -9,9 +9,10 @@
 
 ## Table of Contents  
 - [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-installation) 
-- [How Indeed Jobs work](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-settings)
-- [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-how-indeed-jobs-work)
+- [How Indeed Jobs work](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-how-indeed-jobs-work)
+- [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-settings)
 - [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-shortcodes)
+- [XML Feed Export](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-xml-feed-export)
 - [Support Policy](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-support-policy)
 
 ## Installation
@@ -63,6 +64,12 @@ The Indeed plugin comes with one shortcode: `[indeed_jobs]`. This lets you list 
 - `jt` - Controls the job type you are searching for, e.g. fulltime. Defaults to what you use in the settings.
 - `start` - Offset (defaults to 0).
 - `radius` - Radius (defaults to 25) from your search location.
+
+## XML Feed Export
+
+[Indeed lets you list your own jobs on Indeed if you provide them with an XML Feed](http://www.indeed.com/intl/en/xmlinfo.html). This plugin can generate the feed if you enable it in settings.
+
+All jobs which are published and non-filled will be included in your feed, and when enabled it will be found at `yoursite.com/indeed-job-feed/'. Once your feed is setup and running, [submit it to Indeed here](https://ads.indeed.com/includejobs).
 
 ## Support Policy
 
