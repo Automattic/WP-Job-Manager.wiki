@@ -8,8 +8,9 @@
 </table>
 
 ## Table of Contents  
-- [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-installation)  
-- [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-settings)
+- [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-installation) 
+- [How Indeed Jobs work](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-settings)
+- [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-how-indeed-jobs-work)
 - [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-shortcodes)
 - [Support Policy](https://github.com/mikejolley/WP-Job-Manager/wiki/indeed-integration#wiki-support-policy)
 
