@@ -2,7 +2,7 @@
 <tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_info.png" /></th>
 <td style="vertical-align:middle;">
-<strong>Indeed Integration</strong> is a paid plugin for <strong>WP Job Manager 1.7+</strong> which lets you query and show sponsored results from Indeed when listing jobs, or list only Indeed jobs via a shortcode. <a href="http://mikejolley.com/projects/wp-job-manager/add-ons/indeed-integration/">Read more here.</a>
+<strong>Indeed Integration</strong> is a paid plugin for <strong>WP Job Manager 1.7+</strong> which lets you query and show sponsored results from Indeed when listing jobs, list Indeed jobs via a shortcode, and list your own listings on Indeed by generating an XML feed. <a href="http://mikejolley.com/projects/wp-job-manager/add-ons/indeed-integration/">Read more here.</a>
 </td>
 </tr>
 </table>
@@ -27,7 +27,9 @@ Any jobs shown will link right through to Indeed where the user can read more de
 
 The settings are found in `Job Manager > Settings > Indeed Integration`. The following settings are available:
 
-- **Publisher ID** - To show search results from Indeed you will need a publisher account. Obtain this here: [https://ads.indeed.com/jobroll/signup](https://ads.indeed.com/jobroll/signup)
+- **Publisher ID** - To show search results from Indeed you will need a publisher account. Obtain this here: [https://ads.indeed.com/jobroll/signup](https://ads.indeed.com/jobroll/signup). This is also needed in order to generate a feed for exporting to Indeed.
+- **Enable Indeed XML feed.** - Choose whether or not you want to generate a job export feed for Indeed. See [http://www.indeed.com/intl/en/xmlinfo.html](http://www.indeed.com/intl/en/xmlinfo.html).
+- **Enable backfilling jobs from Indeed** - Choose whether or not you want to display jobs on your site from Indeed.
 - **Site type** - Choose where results should come from. Indeed supports Job boards and Employer websites (or both).
 - **Attribution** - Indeed require attribution when including their listings. Enable this to automatically display the attribution image.
 
