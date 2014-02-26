@@ -14,15 +14,15 @@
 </table>
 
 ## Table of Contents  
-- [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#installation)  
-- [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#settings)
-- [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#shortcodes)
-- [The resume submission process](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#the-resume-submission-process)
-- [Administrating and creating resumes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#administrating-and-creating-resumes)
-- [Advanced: Overriding Templates](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#advanced-overriding-templates)
-- [Advanced: Template tags](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#advanced-template-tags)
-- [Advanced: Editing resume submission fields](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#advanced-editing-resume-submission-fields)
-- [Support Policy](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#support-policy)
+- [Installation](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-installation)  
+- [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-settings)
+- [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-shortcodes)
+- [The resume submission process](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-the-resume-submission-process)
+- [Administrating and creating resumes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-administrating-and-creating-resumes)
+- [Advanced: Overriding Templates](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-advanced-overriding-templates)
+- [Advanced: Template tags](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-advanced-template-tags)
+- [Advanced: Editing resume submission fields](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-advanced-editing-resume-submission-fields)
+- [Support Policy](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-support-policy)
 
 ## Installation
 
