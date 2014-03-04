@@ -22,7 +22,7 @@ Once you have your page setup, you can head over to _Job Listings > Settings > J
 
 * __Alert Email Content__ - This option controls the content of your alerts emails. Emails are plain text.
 * __Alert Duration__ - Entering a number here will cause a users alerts to expire are X days. When expired, the user can login to their alerts page to re-enable them for another X days.
-* __Alerts Page Slug__ - *important*: this is the slug of the page which you setup to house the [job_alerts] shortcode. The plugin uses this for links etc so it knows where to send the users to manage alerts.
+* __Alerts Page Slug__ - *important*: this is the slug of the page which you setup to house the [job_alerts] shortcode. The plugin uses this for links etc so it knows where to send the users to manage alerts. Use the slug for the page, or if the page is a child of another, add in the format `parent-page-slug/child-page-slug`
 
 ## Using job alerts
 
