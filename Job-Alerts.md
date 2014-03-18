@@ -47,7 +47,7 @@ Once an alert is created (or enabled) a [WordPress cron event will be scheduled]
 
 ## Ensuring cron jobs are triggered for low traffic sites
 
-WP Cron jobs are triggered when the site is visited by a user or bot. If you want cron jobs to trigger more often or more reliably, consider this tutorial: [http://wpdailybits.com/blog/replace-wordpress-cron-with-real-cron-job/74](http://wpdailybits.com/blog/replace-wordpress-cron-with-real-cron-job/74)
+WP Cron jobs are triggered when the site is visited by a user or bot. If you want cron jobs to trigger more often or more reliably, consider this tutorial: [http://wpdailybits.com/blog/replace-wordpress-cron-with-real-cron-job/74](http://wpdailybits.com/blog/replace-wordpress-cron-with-real-cron-job/74) or try this WordPress plugin http://wordpress.org/plugins/easycron/
 
 ## Emails aren't getting sent
 
