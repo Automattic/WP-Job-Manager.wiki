@@ -18,6 +18,7 @@
 - [Settings](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-settings)
 - [Shortcodes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-shortcodes)
 - [The resume submission process](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-the-resume-submission-process)
+- [Applying with a resume](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-applying-with-a-resume)
 - [Administrating and creating resumes](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-administrating-and-creating-resumes)
 - [Advanced: Overriding Templates](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-advanced-overriding-templates)
 - [Advanced: Template tags](https://github.com/mikejolley/WP-Job-Manager/wiki/resume-manager#wiki-advanced-template-tags)
@@ -88,6 +89,15 @@ Upon visiting the form, **step 1** lets the user input resume details including:
 5. Education and experience - again, users can add as many of these items as they want.
 
 **Step 2** is a preview where they can see how the resume will look. From then they can click back to edit the resume further, or click submit to go to **step 3** where a confirmation is displayed.
+
+## Applying with a resume
+You can allow logged in users with resume's on file to apply to jobs using their online resume. To do this:
+
+1. Go to Resumes > Settings and enable the "Allow candidates to apply to jobs with resumes" setting
+2. Now when logged in users go to apply for a job (which has its application method set to an email address), they will have the option to submit a form with fields for resume + message.
+3. The employer will receive the message and a 'view' link for the resume. This link includes a hash allowing them to bypass any access restrictions on resumes in place so they can view the details online.
+
+![The apply form](http://mikejolley.com/wp-content/uploads/2014/04/2014-04-06-at-11.36.png)
 
 ## Administrating and creating resumes
 Resumes can be approved, edited, viewed or submitted manually from the **Resumes** top level menu item in WordPress admin. This functionality works a lot like posts and job listings.
