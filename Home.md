@@ -4,7 +4,7 @@ WP Job Manager lets you manage job listings from the WordPress admin panel, and 
 <tr>
 <th style="vertical-align:middle;"><img src="http://mikejolley.com/wp-content/uploads/2013/09/github_docs.png" /></th>
 <td style="vertical-align:middle;">
-<strong>Documentation</strong>: Documentation can be found on the WP Job Manager site here: [https://wpjobmanager.com/documentation/](https://wpjobmanager.com/documentation/)
+<strong>Documentation</strong>: Documentation can be found on the WP Job Manager site here: [[https://wpjobmanager.com/documentation/]]
 </td>
 </tr>
 <tr>
