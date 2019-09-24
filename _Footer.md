@@ -1,0 +1,1 @@
+[WP Job Manager](https://wordpress.org/plugins/wp-job-manager/) is an open source job board plugin built for [WordPress](https://wordpress.org/) and lovingly crafted by [Automattic](https://automattic.com/) and the WP Job Manager community ❤
