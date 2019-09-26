@@ -46,6 +46,6 @@ fix/shipping-tax-rate-saving
 
 All code merged into master or a release branch must be reviewed by a core maintainer. When ready for review, please request review from your PR. All PRs must be approved before merging and a core maintainer is responsible for merging into `master`.
 
-Current core maintainers: @jom, @alexsanford, @donnapep, @roundhill
+Current core maintainers: [@jom](https://github.com/jom), [@alexsanford](https://github.com/alexsanford), [@donnapep](https://github.com/donnapep), [@roundhill](https://github.com/roundhill)
 
 Source: [WooCommerce Git Flow](https://github.com/woocommerce/woocommerce/wiki/WooCommerce-Git-Flow)
