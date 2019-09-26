@@ -9,8 +9,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 For core development, we use the following structure and flow.
-
-![Git Flow](https://github.com/woocommerce/woocommerce/wiki/images/flow.png)
+![Our Git Flow](https://raw.githubusercontent.com/Automattic/WP-Job-Manager/master/.github/git-flow.png)
 
 ## Branches
 
